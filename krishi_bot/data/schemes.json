@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "NHB Capital Investment Subsidy (Polyhouse)",
+        "description": "50% subsidy for construction of Hi-tech Polyhouses for Rose & Gerbera cultivation.",
+        "benefit": "₹840/sq.m subsidy limit. Max ₹56 Lakhs per beneficiary.",
+        "eligibility": "Farmers with >2000 sq.m land."
+    },
+    {
+        "id": 2,
+        "name": "Mission for Integrated Development of Horticulture (MIDH) - Cold Storage",
+        "description": "Financial assistance for setting up cold storage units to prevent post-harvest flower loss.",
+        "benefit": "35% subsidy on project cost (Max ₹14 Lakhs).",
+        "eligibility": "Individual farmers or FPOs."
+    },
+    {
+        "id": 3,
+        "name": "Pradhan Mantri Fasal Bima Yojana (PMFBY) - Floriculture",
+        "description": "Crop insurance specifically covering exotic flower crops against weather anomalies.",
+        "benefit": "Insurance coverage up to ₹2 Lakhs/acre with 5% premium.",
+        "eligibility": "All flower growers."
+    },
+    {
+        "id": 4,
+        "name": "APEDA Transport Assistance Scheme",
+        "description": "Freight subsidy for exporting fresh cut flowers (Roses, Carnations) to international markets.",
+        "benefit": "Reimbursement of air freight cost up to ₹50/kg.",
+        "eligibility": "Export-oriented flower growers."
+    },
+    {
+        "id": 5,
+        "name": "Drip Irrigation Subsidy (PMKSY)",
+        "description": "Subsidy for installing precision irrigation for flower beds.",
+        "benefit": "90% subsidy for Small/Marginal farmers, 80% for others.",
+        "eligibility": "All farmers."
+    }
+]

@@ -1,0 +1,9 @@
+python-telegram-bot[job-queue]
+google-generativeai
+python-dotenv
+supabase
+aiohttp
+requests
+beautifulsoup4
+firebase-admin
+pillow
